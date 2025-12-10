@@ -1,0 +1,27 @@
+    body {
+      font-family: Arial, sans-serif;
+    }
+    .tabla1 {
+      background-color: rgb(248, 6, 6);
+      padding: 20px;
+    }
+    .tabla2 {
+      background-color: rgb(9, 5, 250);
+      padding: 20px;
+    }
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin-bottom: 30px;
+    }
+    .gris-claro {
+      background-color: #f6f7f6;
+    }
+    .cafe-claro {
+      background-color: #968464;
+    }
+    th, td {
+      border: 1px solid #000;
+      padding: 8px;
+      text-align: center;
+    }
